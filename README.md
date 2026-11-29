@@ -3,7 +3,7 @@
 **Local-first security tools. Six products. Zero telemetry.**
 Built by R.D. Hodges, U.S. Navy veteran · TGE Collective LLC.
 
-[Catalog / checkout](https://tgescllc.netlify.app/) · Support: tgerd101010@gmail.com
+[Catalog / checkout](https://tgescllc.pages.dev/) · [Shop on Ko-fi](https://ko-fi.com/tgesc/shop) · Support: tgerd101010@gmail.com
 
 Pay once (except TGE Ops Agent). Zip is emailed after Stripe checkout. No account. Nothing phones home.
 
